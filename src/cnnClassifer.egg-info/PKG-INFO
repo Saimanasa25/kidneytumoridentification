@@ -1,5 +1,5 @@
 Metadata-Version: 2.4
-Name: cnnClassifier
+Name: cnnClassifer
 Version: 0.0.0
 Summary: A small python package for CNN app
 Home-page: https://github.com/Saimanasa25/Kidney-Disease-Classification-MLflow-DVC

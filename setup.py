@@ -7,7 +7,7 @@ __version__ = "0.0.0"
 
 REPO_NAME = "Kidney-Disease-Classification-MLflow-DVC"
 AUTHOR_USER_NAME = "Saimanasa25"
-SRC_REPO = "cnnClassifier"
+SRC_REPO = "cnnClassifer"
 AUTHOR_EMAIL = "kalyanamanasa@gmail.com"
 
 setuptools.setup(
